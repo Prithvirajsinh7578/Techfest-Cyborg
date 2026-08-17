@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Techfest 2026 — Cyborg Genesis | Asia's Largest Science & Technology Festival</title>
+  <meta name="description" content="Step into the Cyborg Era at Techfest 2024, Asia's Largest Science & Technology Festival. Competitions, Workshops, Lectures, Exhibitions, and electrifying Proshows await." />
+  <meta name="keywords" content="Techfest, IIT Bombay, Science Festival, Technology, Cyborg Genesis, Robotics, AI, College Fest" />
+  <meta name="author" content="Prithvirajsinh Gharia — Techfest College Ambassador" />
+  <meta property="og:title" content="Techfest 2026 — Cyborg Genesis" />
+  <meta property="og:description" content="Asia's Largest Science & Technology Festival. Step into the Cyborg Era." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Background Layers -->
+  <div class="bg-grid"></div>
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== FLOATING NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-icon">
+        <!-- Robotic Eye SVG -->
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="20" cy="20" r="18" stroke="url(#grad-logo)" stroke-width="2" fill="none"/>
+          <circle cx="20" cy="20" r="8" fill="url(#grad-logo)"/>
+          <circle cx="20" cy="20" r="3" fill="#0A0A0A"/>
+          <line x1="2" y1="20" x2="10" y2="20" stroke="#00F0FF" stroke-width="1" opacity="0.5"/>
+          <line x1="30" y1="20" x2="38" y2="20" stroke="#00F0FF" stroke-width="1" opacity="0.5"/>
+          <line x1="20" y1="2" x2="20" y2="10" stroke="#00F0FF" stroke-width="1" opacity="0.5"/>
+          <line x1="20" y1="30" x2="20" y2="38" stroke="#00F0FF" stroke-width="1" opacity="0.5"/>
+          <defs>
+            <linearGradient id="grad-logo" x1="0" y1="0" x2="40" y2="40">
+              <stop offset="0%" stop-color="#00F0FF"/>
+              <stop offset="100%" stop-color="#B026FF"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="logo-text">TECHFEST</span>
+    </a>
+
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#segments">Competitions</a></li>
+      <li><a href="#segments">Workshops</a></li>
+      <li><a href="#segments">Lectures</a></li>
+      <li><a href="#segments">Exhibitions</a></li>
+      <li><a href="#segments">Technoholix</a></li>
+      <li><a href="#sponsors">Sponsors</a></li>
+    </ul>
+
+    <div class="nav-actions">
+      <a href="https://ca.techfest.org/" class="btn btn-violet" id="btn-ca-portal" target="_blank" rel="noopener">CA Portal</a>
+      <a href="https://techfest.org/" class="btn btn-cyan" id="btn-register" target="_blank" rel="noopener">Register</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#segments">Competitions</a>
+    <a href="#segments">Workshops</a>
+    <a href="#segments">Lectures</a>
+    <a href="#segments">Exhibitions</a>
+    <a href="#segments">Technoholix</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="https://ca.techfest.org/" class="btn btn-violet" style="margin-top: 20px;" target="_blank" rel="noopener">CA Portal</a>
+    <a href="https://techfest.org/" class="btn btn-cyan" target="_blank" rel="noopener">Register</a>
+  </div>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="hero-subheading">Welcome to the Future of Innovation</p>
+          <h1 class="hero-title">
+            <span class="glitch" data-text="TECHFEST">TECHFEST</span>
+          </h1>
+          <p class="hero-year">2 0 2 6</p>
+          <p class="hero-desc">
+            <strong>Asia's Largest Science & Technology Festival.</strong><br/>
+            Step into the Cyborg Era — where human ingenuity fuses with machine intelligence.
+          </p>
+          <div class="hero-ctas">
+            <a href="#segments" class="btn btn-cyan btn-large" id="btn-explore">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><polyline points="22 8.5 12 15.5 2 8.5"/></svg>
+              Explore Events
+            </a>
+            <a href="#ca-section" class="btn btn-outline btn-large" id="btn-join-ca">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+              Join as Campus Ambassador
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/cyborg-hero.jpg" alt="Cyborg Genesis — Futuristic Mecha Helmet" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// Decode the Legacy</span>
+        <h2 class="section-title">About <span class="highlight-cyan">Techfest</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal reveal-delay-1">
+          <div class="hologram-container">
+            <div class="hologram-ring"></div>
+            <div class="hologram-ring"></div>
+            <div class="hologram-ring"></div>
+            <div class="hologram-core">
+              <!-- Brain-Chip SVG -->
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="16" y="16" width="32" height="32" rx="4" stroke="#00F0FF" stroke-width="1.5" fill="none"/>
+                <rect x="22" y="22" width="20" height="20" rx="2" stroke="#B026FF" stroke-width="1" fill="none"/>
+                <circle cx="32" cy="32" r="5" fill="#00F0FF" opacity="0.3"/>
+                <circle cx="32" cy="32" r="2" fill="#00F0FF"/>
+                <!-- Connection lines -->
+                <line x1="16" y1="26" x2="8" y2="26" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="16" y1="32" x2="4" y2="32" stroke="#B026FF" stroke-width="1"/>
+                <line x1="16" y1="38" x2="8" y2="38" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="48" y1="26" x2="56" y2="26" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="48" y1="32" x2="60" y2="32" stroke="#B026FF" stroke-width="1"/>
+                <line x1="48" y1="38" x2="56" y2="38" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="26" y1="16" x2="26" y2="8" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="32" y1="16" x2="32" y2="4" stroke="#B026FF" stroke-width="1"/>
+                <line x1="38" y1="16" x2="38" y2="8" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="26" y1="48" x2="26" y2="56" stroke="#00F0FF" stroke-width="1"/>
+                <line x1="32" y1="48" x2="32" y2="60" stroke="#B026FF" stroke-width="1"/>
+                <line x1="38" y1="48" x2="38" y2="56" stroke="#00F0FF" stroke-width="1"/>
+                <!-- Dots at ends -->
+                <circle cx="8" cy="26" r="2" fill="#00F0FF" opacity="0.6"/>
+                <circle cx="4" cy="32" r="2" fill="#B026FF" opacity="0.6"/>
+                <circle cx="8" cy="38" r="2" fill="#00F0FF" opacity="0.6"/>
+                <circle cx="56" cy="26" r="2" fill="#00F0FF" opacity="0.6"/>
+                <circle cx="60" cy="32" r="2" fill="#B026FF" opacity="0.6"/>
+                <circle cx="56" cy="38" r="2" fill="#00F0FF" opacity="0.6"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="about-content reveal reveal-delay-2">
+          <h3>Where <span style="color: var(--cyan);">Human Intelligence</span> Meets <span style="color: var(--violet);">Artificial Supremacy</span></h3>
+          <p>
+            For over two decades, Techfest — IIT Bombay's flagship science and technology festival — has stood as <strong style="color: var(--text-primary);">Asia's largest congregation of young innovators</strong>. With a footfall of <strong style="color: var(--cyan);">175,000+</strong> and participation from <strong style="color: var(--violet);">2,500+ colleges</strong> worldwide, it is the ultimate arena for dreamers and doers.
+          </p>
+          <p>
+            This year's theme, <strong style="color: var(--green);">Cyborg Genesis</strong>, explores the razor's edge between biology and technology — a future where cybernetic enhancements redefine human potential.
+          </p>
+          <div class="about-stats">
+            <div class="stat-item">
+              <div class="stat-number" data-target="175000" data-suffix="+">0</div>
+              <div class="stat-label">Footfall</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-target="2500" data-suffix="+">0</div>
+              <div class="stat-label">Colleges</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-target="80" data-suffix="+">0</div>
+              <div class="stat-label">Events</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number" data-target="20" data-prefix="₹" data-suffix="L+">0</div>
+              <div class="stat-label">Prize Pool</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CORE SEGMENTS ===== -->
+  <section class="section-padding" id="segments">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// Core Segments</span>
+        <h2 class="section-title">Enter the <span class="highlight-violet">Cyber Arena</span></h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="segments-grid">
+
+        <!-- Competitions -->
+        <div class="segment-card reveal reveal-delay-1">
+          <div class="segment-icon" style="color: var(--cyan);">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="24" r="20"/>
+              <path d="M18 18l6-6 6 6M18 30l6 6 6-6"/>
+              <path d="M15 24h18"/>
+              <circle cx="24" cy="24" r="4" fill="currentColor" opacity="0.3"/>
+            </svg>
+          </div>
+          <h3>Competitions</h3>
+          <p>Test your mettle in Robotics, Coding, and AI. Compete against the brightest minds across the globe.</p>
+        </div>
+
+        <!-- Workshops -->
+        <div class="segment-card reveal reveal-delay-2">
+          <div class="segment-icon" style="color: var(--violet);">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect x="10" y="10" width="28" height="28" rx="3"/>
+              <rect x="16" y="16" width="16" height="16" rx="2"/>
+              <circle cx="24" cy="24" r="3" fill="currentColor" opacity="0.3"/>
+              <line x1="10" y1="18" x2="4" y2="18"/>
+              <line x1="10" y1="24" x2="4" y2="24"/>
+              <line x1="10" y1="30" x2="4" y2="30"/>
+              <line x1="38" y1="18" x2="44" y2="18"/>
+              <line x1="38" y1="24" x2="44" y2="24"/>
+              <line x1="38" y1="30" x2="44" y2="30"/>
+            </svg>
+          </div>
+          <h3>Workshops</h3>
+          <p>Learn from industry pioneers. Upskill your tech stack with hands-on sessions in bleeding-edge domains.</p>
+        </div>
+
+        <!-- Lectures -->
+        <div class="segment-card reveal reveal-delay-3">
+          <div class="segment-icon" style="color: var(--cyan);">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <circle cx="24" cy="18" r="10"/>
+              <path d="M24 28c-8 0-16 4-16 10v4h32v-4c0-6-8-10-16-10z" fill="currentColor" opacity="0.1"/>
+              <circle cx="24" cy="16" r="3" fill="currentColor" opacity="0.3"/>
+              <path d="M18 10c2-4 10-4 12 0"/>
+              <line x1="24" y1="8" x2="24" y2="4"/>
+              <circle cx="24" cy="3" r="1.5" fill="currentColor" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3>Lectures</h3>
+          <p>Insights from Nobel Laureates, Tech Giants, and visionary leaders shaping our tomorrow.</p>
+        </div>
+
+        <!-- Exhibitions -->
+        <div class="segment-card reveal reveal-delay-4">
+          <div class="segment-icon" style="color: var(--green);">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M8 36h32M12 28l4-12h16l4 12"/>
+              <rect x="18" y="8" width="12" height="8" rx="2"/>
+              <circle cx="24" cy="12" r="2" fill="currentColor" opacity="0.3"/>
+              <line x1="24" y1="28" x2="24" y2="36"/>
+              <ellipse cx="24" cy="32" rx="10" ry="3" fill="currentColor" opacity="0.05"/>
+            </svg>
+          </div>
+          <h3>Exhibitions</h3>
+          <p>Witness cutting-edge global tech displays. Experience the future, today.</p>
+        </div>
+
+        <!-- Ideates -->
+        <div class="segment-card reveal reveal-delay-5">
+          <div class="segment-icon" style="color: var(--violet);">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M24 4c-8 0-14 6-14 14 0 5 3 9 7 11v5h14v-5c4-2 7-6 7-11 0-8-6-14-14-14z"/>
+              <line x1="20" y1="38" x2="28" y2="38"/>
+              <line x1="21" y1="42" x2="27" y2="42"/>
+              <circle cx="24" cy="18" r="4" fill="currentColor" opacity="0.15"/>
+              <line x1="24" y1="14" x2="24" y2="22"/>
+              <line x1="20" y1="18" x2="28" y2="18"/>
+            </svg>
+          </div>
+          <h3>Ideates</h3>
+          <p>Solve real-world problems for a better tomorrow. Innovation meets impact.</p>
+        </div>
+
+        <!-- Technoholix -->
+        <div class="segment-card reveal reveal-delay-6">
+          <div class="segment-icon" style="color: var(--green);">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M6 30 L12 18 L18 26 L24 10 L30 22 L36 14 L42 28"/>
+              <rect x="8" y="34" width="4" height="8" rx="1" fill="currentColor" opacity="0.2"/>
+              <rect x="16" y="30" width="4" height="12" rx="1" fill="currentColor" opacity="0.3"/>
+              <rect x="24" y="26" width="4" height="16" rx="1" fill="currentColor" opacity="0.4"/>
+              <rect x="32" y="32" width="4" height="10" rx="1" fill="currentColor" opacity="0.3"/>
+              <circle cx="24" cy="10" r="2" fill="currentColor" opacity="0.5"/>
+            </svg>
+          </div>
+          <h3>Technoholix</h3>
+          <p>EDM nights, laser shows, and futuristic entertainment. The ultimate proshow experience.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CA SPOTLIGHT ===== -->
+  <section class="ca-section section-padding" id="ca-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// Campus Ambassador Program</span>
+        <h2 class="section-title">Lead the <span class="highlight-cyan">Cyber Revolution</span> on Your Campus</h2>
+        <div class="section-line"></div>
+      </div>
+      <div class="ca-grid">
+        <div class="ca-content reveal reveal-delay-1">
+          <h3>Become the <span style="color: var(--violet);">Bridge</span> Between Your Campus & the Future</h3>
+          <ul class="ca-perks">
+            <li>
+              <span class="perk-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </span>
+              Official Certificates & Letter of Recommendation
+            </li>
+            <li>
+              <span class="perk-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              </span>
+              Exclusive Internship Opportunities
+            </li>
+            <li>
+              <span class="perk-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </span>
+              VIP Access to All Proshows & Events
+            </li>
+            <li>
+              <span class="perk-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+              </span>
+              Exclusive Techfest Merchandise & Goodies
+            </li>
+            <li>
+              <span class="perk-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              Leadership & Networking with IIT Bombay
+            </li>
+          </ul>
+          <a href="https://ca.techfest.org/" class="btn btn-violet btn-large" id="btn-apply-ca" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg>
+            Apply for CA
+          </a>
+        </div>
+        <div class="ca-dashboard reveal-scale reveal-delay-2">
+          <div class="dashboard-header">
+            <h4>CA Dashboard</h4>
+            <span class="status-badge">● Active</span>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-label">
+              <span>Registrations</span>
+              <span>78/100</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill cyan" data-width="78%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-label">
+              <span>Social Reach</span>
+              <span>2,400 pts</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill violet" data-width="62%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-item">
+            <div class="progress-label">
+              <span>Event Promotions</span>
+              <span>15/20</span>
+            </div>
+            <div class="progress-bar">
+              <div class="progress-fill green" data-width="75%" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="dashboard-stats">
+            <div class="dash-stat">
+              <div class="value" style="color: var(--cyan);">Rank #12</div>
+              <div class="label">Leaderboard</div>
+            </div>
+            <div class="dash-stat">
+              <div class="value" style="color: var(--violet);">4,670</div>
+              <div class="label">Total Points</div>
+            </div>
+            <div class="dash-stat">
+              <div class="value" style="color: var(--green);">Gold</div>
+              <div class="label">Tier</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SPONSORS MARQUEE ===== -->
+  <section class="sponsors section-padding" id="sponsors">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">// Partners & Sponsors</span>
+        <h2 class="section-title">Powered by <span class="highlight-cyan">Industry Giants</span></h2>
+        <div class="section-line"></div>
+      </div>
+    </div>
+    <div style="overflow: hidden; margin-top: 40px;">
+      <div class="sponsors-track">
+        <!-- Google -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold">
+              <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan>
+            </text>
+          </svg>
+        </div>
+        <!-- Microsoft -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 140 40" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="8" width="10" height="10" fill="#F25022"/>
+            <rect x="17" y="8" width="10" height="10" fill="#7FBA00"/>
+            <rect x="5" y="20" width="10" height="10" fill="#00A4EF"/>
+            <rect x="17" y="20" width="10" height="10" fill="#FFB900"/>
+            <text x="34" y="26" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">Microsoft</text>
+          </svg>
+        </div>
+        <!-- Intel -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0071C5">intel</text>
+          </svg>
+        </div>
+        <!-- NVIDIA -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="8" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#76B900">NVIDIA</text>
+          </svg>
+        </div>
+        <!-- Tesla -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#CC0000">Tesla</text>
+          </svg>
+        </div>
+        <!-- Meta -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="12" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0668E1">Meta</text>
+          </svg>
+        </div>
+        <!-- Amazon -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="8" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FF9900">amazon</text>
+          </svg>
+        </div>
+        <!-- IBM -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0530AD">IBM</text>
+          </svg>
+        </div>
+        <!-- Duplicate set for seamless marquee -->
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 120 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="bold">
+              <tspan fill="#4285F4">G</tspan><tspan fill="#EA4335">o</tspan><tspan fill="#FBBC05">o</tspan><tspan fill="#4285F4">g</tspan><tspan fill="#34A853">l</tspan><tspan fill="#EA4335">e</tspan>
+            </text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 140 40" xmlns="http://www.w3.org/2000/svg">
+            <rect x="5" y="8" width="10" height="10" fill="#F25022"/>
+            <rect x="17" y="8" width="10" height="10" fill="#7FBA00"/>
+            <rect x="5" y="20" width="10" height="10" fill="#00A4EF"/>
+            <rect x="17" y="20" width="10" height="10" fill="#FFB900"/>
+            <text x="34" y="26" font-family="Segoe UI, sans-serif" font-size="14" fill="#FFFFFF">Microsoft</text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0071C5">intel</text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="8" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#76B900">NVIDIA</text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#CC0000">Tesla</text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 80 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="12" y="28" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#0668E1">Meta</text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="8" y="28" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#FF9900">amazon</text>
+          </svg>
+        </div>
+        <div class="sponsor-logo">
+          <svg viewBox="0 0 60 40" xmlns="http://www.w3.org/2000/svg">
+            <text x="10" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#0530AD">IBM</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">TECHFEST 2026</div>
+          <p>Asia's Largest Science & Technology Festival.<br/>IIT Bombay. The Cyborg Era begins.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Press Kit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <div class="social-icons">
+            <!-- Instagram -->
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor"/></svg>
+            </a>
+            <!-- X (Twitter) -->
+            <a href="#" class="social-icon" aria-label="X">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <!-- LinkedIn -->
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <!-- YouTube -->
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Designed by <span>Prithvirajsinh Gharia</span> | Techfest College Ambassador &copy; 2026
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
